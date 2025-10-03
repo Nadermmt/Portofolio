@@ -26,7 +26,7 @@ const Footer: React.FC = () => {
                 }
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-800 text-gray-300 hover:text-white hover:bg-primary-600 transition-all duration-200 hover:-translate-y-0.5"
+                className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-800 text-gray-300 hover:text-white hover:bg-blue-600 transition-all duration-200 hover:-translate-y-0.5"
                 aria-label="GitHub"
               >
                 <FaGithub size={20} />
@@ -38,14 +38,14 @@ const Footer: React.FC = () => {
                 }
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-800 text-gray-300 hover:text-white hover:bg-primary-600 transition-all duration-200 hover:-translate-y-0.5"
+                className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-800 text-gray-300 hover:text-white hover:bg-blue-600 transition-all duration-200 hover:-translate-y-0.5"
                 aria-label="LinkedIn"
               >
                 <FaLinkedin size={20} />
               </a>
               <a
                 href={`mailto:${PROFILE.contact.email}`}
-                className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-800 text-gray-300 hover:text-white hover:bg-primary-600 transition-all duration-200 hover:-translate-y-0.5"
+                className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-800 text-gray-300 hover:text-white hover:bg-blue-600 transition-all duration-200 hover:-translate-y-0.5"
                 aria-label="Email"
               >
                 <FaEnvelope size={20} />

@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "../styles/globals.css";
 
 export const metadata: Metadata = {
-  title: "Nader Magdy - Full Stack Developer",
+  title: "Nader Magdy - Full Stack Engineer",
   description:
-    "Full Stack Developer specializing in React, NextJS, and modern web technologies",
+    "Full Stack Engineer specializing in React, NextJS, and modern web technologies",
   icons: {
     icon: "/favicon.ico",
   },

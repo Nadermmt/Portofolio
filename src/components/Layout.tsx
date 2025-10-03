@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Header from "./Header";
 import Landing from "./Landing";
+import Skills from "./Skills";
 import Projects from "./Projects";
 import Contact from "./Contact";
 import Footer from "./Footer";
@@ -34,11 +35,12 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
   }, [lastScrollY]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
+    <div className="min-h-screen bg-gray-900">
       <Header isVisible={isHeaderVisible} />
       {children || (
         <>
           <Landing />
+          <Skills />
           <Projects />
           <Contact />
           <Footer />

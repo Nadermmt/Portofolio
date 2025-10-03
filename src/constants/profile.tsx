@@ -27,10 +27,10 @@ export interface ContactInfo {
 export const PROFILE = {
   // Personal Information
   name: "Nader Magdy",
-  title: "Full Stack Developer",
+  title: "Full Stack Engineer",
   subtitle: "Passionate about creating exceptional digital experiences",
   description:
-    "I build modern, scalable web applications with cutting-edge technologies. Passionate about creating exceptional user experiences and robust backend systems.",
+    "I build modern, scalable web and mobile applications with cutting-edge technologies. Passionate about creating exceptional user experiences and robust backend systems.",
 
   // Contact Information
   contact: {
@@ -224,7 +224,7 @@ export const PROFILE = {
   about: {
     title: "About Me",
     description:
-      "I'm a passionate Full Stack Developer with expertise in modern web technologies. I love building scalable applications and solving complex problems.",
+      "I'm a passionate Full Stack Engineer with expertise in modern web and mobile technologies. I love building scalable applications and solving complex problems.",
     skills: [
       "React Native",
       "NextJS",
@@ -253,7 +253,7 @@ export const PROFILE = {
   // Footer
   footer: {
     description:
-      "Full Stack Developer passionate about creating exceptional digital experiences.",
+      "Full Stack Engineer passionate about creating exceptional digital experiences with web and mobile applications.",
     copyright: "Made with ❤️ using React & TypeScript",
   },
 };
